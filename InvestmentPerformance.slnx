@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="InvestmentPerformance.Api/InvestmentPerformance.Api.csproj" />
+  <Project Path="InvestmentPerformance.Tests/InvestmentPerformance.Tests.csproj" />
+</Solution>
